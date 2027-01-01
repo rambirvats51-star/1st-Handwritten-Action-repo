@@ -1,0 +1,14 @@
+name: reuseable
+
+on: 
+  workflow_call:
+
+ job:
+  namay:
+    runs_on:ubuntu_latest
+  steps:
+  - name: hello world
+    run: echo"hello rambir"
+
+  - name: happy new near
+    runs : echo"happy new year" 
