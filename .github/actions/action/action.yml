@@ -1,10 +1,9 @@
-name: action.yml
-description: hello 
-runs: 
-  using : composite
+name: Hello Action
+description: hello
 
-  steps: 
- 
-  - name: hello world
-    run : echo "Happy new year"
-    shell: bash
+runs:
+  using: composite
+  steps:
+    - name: hello world
+      run: echo "Happy new year"
+      shell: bash
