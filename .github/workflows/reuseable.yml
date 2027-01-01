@@ -8,5 +8,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Hello
-        uses: ./.github/actions/action
+    - name: checkout
+      uses: actions/chekcout @v4
+    - name: Hello
+      uses: ./.github/actions/action
