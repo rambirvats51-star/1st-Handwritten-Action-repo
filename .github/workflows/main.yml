@@ -1,0 +1,6 @@
+name: main repository
+on:
+  workflow_dispatch:
+jobs:
+   first-job:
+     uses: ./.github/workflows/reuseable.yml
