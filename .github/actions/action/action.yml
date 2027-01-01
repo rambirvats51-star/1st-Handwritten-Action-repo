@@ -4,8 +4,7 @@ description: hello
 runs:
   using: composite
   steps:
-    - name: checkout
-      uses: actions/checkout@v4
+  
     - name: hello world
       run: echo "Happy new year"
       shell: bash
