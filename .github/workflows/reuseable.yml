@@ -9,4 +9,4 @@ jobs:
 
     steps:
       - name: Hello
-        run: echo "Hello Rambir"
+        uses: ./.github/actions/action
